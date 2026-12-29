@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة asn1 للغة APL
 
 مكتبة asn1 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asn1`.
